@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - CyberWarLab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration:none; color:white;">
+                <i class="fa-solid fa-user-secret"></i> CyberWar<span>Lab</span>
+            </a>
+        </div>
+        <div class="nav-buttons">
+            <a href="login.html" class="btn-login">Login</a>
+        </div>
+    </nav>
+
+    <div class="auth-wrapper">
+        <div class="auth-card red-glow-border">
+            <div class="auth-header">
+                <h2>Join the <span class="highlight-red">Elite</span></h2>
+                <p>Begin your cyber operations journey</p>
+            </div>
+
+            <form action="#">
+                <div class="input-group">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Username" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+
+                <button type="submit" class="auth-btn btn-red">
+                    INITIALIZE ACCOUNT <i class="fa-solid fa-power-off"></i>
+                </button>
+
+                <p class="switch-auth">
+                    Already an agent? <a href="login.html" class="red-link">Login here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
